@@ -1,0 +1,17 @@
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/bin/Debug/net11.0/EFCore
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/bin/Debug/net11.0/EFCore.deps.json
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/bin/Debug/net11.0/EFCore.runtimeconfig.json
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/bin/Debug/net11.0/EFCore.runtimeconfig.dev.json
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/bin/Debug/net11.0/EFCore.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/bin/Debug/net11.0/EFCore.pdb
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.GeneratedMSBuildEditorConfig.editorconfig
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.AssemblyInfoInputs.cache
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.AssemblyInfo.cs
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.csproj.CoreCompileInputs.cache
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.sourcelink.json
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/refint/EFCore.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.pdb
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.genruntimeconfig.cache
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/ref/EFCore.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/EFCore/obj/Debug/net11.0/EFCore.csproj.Up2Date

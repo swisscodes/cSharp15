@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="EFCore/EFCore.csproj" />
+  <Project Path="Northwind.DataContext/Northwind.DataContext.csproj" />
+  <Project Path="Northwind.EntityModels/Northwind.EntityModels.csproj" />
+</Solution>

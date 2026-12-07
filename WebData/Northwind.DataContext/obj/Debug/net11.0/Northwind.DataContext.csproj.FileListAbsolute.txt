@@ -1,0 +1,16 @@
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/bin/Debug/net11.0/Northwind.DataContext.deps.json
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/bin/Debug/net11.0/Northwind.DataContext.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/bin/Debug/net11.0/Northwind.DataContext.pdb
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/bin/Debug/net11.0/Northwind.EntityModels.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/bin/Debug/net11.0/Northwind.EntityModels.pdb
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwind.DataContext.csproj.AssemblyReference.cache
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwind.DataContext.GeneratedMSBuildEditorConfig.editorconfig
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwind.DataContext.AssemblyInfoInputs.cache
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwind.DataContext.AssemblyInfo.cs
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwind.DataContext.csproj.CoreCompileInputs.cache
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwind.DataContext.sourcelink.json
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwin.BEC4F3BB.Up2Date
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwind.DataContext.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/refint/Northwind.DataContext.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/Northwind.DataContext.pdb
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.DataContext/obj/Debug/net11.0/ref/Northwind.DataContext.dll
