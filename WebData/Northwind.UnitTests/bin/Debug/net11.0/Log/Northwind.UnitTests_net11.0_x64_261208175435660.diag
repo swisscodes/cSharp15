@@ -1,0 +1,21 @@
+2026-12-08T17:54:35.6701437+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 2.5.3+0b1d8b5f7b2186835e2cf26292f3478f7cca087e
+2026-12-08T17:54:35.6705709+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2026-12-08T17:54:35.6719031+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2026-12-08T17:54:35.6719095+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 17:54:35.640
+2026-12-08T17:54:35.6720021+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 15151
+2026-12-08T17:54:35.6720432+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: linux-x64 - .NET 11.0.0
+2026-12-08T17:54:35.6720660+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: /home/swissbobo/.local/share/dotnetup/dotnet/shared/Microsoft.NETCore.App/11.0.0/System.Private.CoreLib.dll
+2026-12-08T17:54:35.6720795+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2026-12-08T17:54:35.6721592+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.UnitTests/bin/Debug/net11.0/Northwind.UnitTests.dll
+2026-12-08T17:54:35.6721692+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.UnitTests/bin/Debug/net11.0/Log --client-port 34891'
+2026-12-08T17:54:35.6749364+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2026-12-08T17:54:35.7134233+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2026-12-08T17:54:35.7227549+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable: 
+2026-12-08T17:54:36.0335490+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: '30ea7c6e-dd24-4152-a360-1387158cd41d' Version: '4.0.4' DisplayName: 'xUnit.net v3 Microsoft.Testing.Platform test framework' Description: 'xUnit.net v3 Microsoft.Testing.Platform test framework'
+2026-12-08T17:54:36.0490056+00:00 xUnit.net INFORMATION xUnit.net v3 In-Process Runner v4.0.4+bc682a7565 (64-bit .NET 11.0.0)
+2026-12-08T17:54:36.1016735+00:00 xUnit.net INFORMATION   Discovering: Northwind.UnitTests
+2026-12-08T17:54:36.1527653+00:00 xUnit.net INFORMATION   Discovered:  Northwind.UnitTests
+2026-12-08T17:54:36.1752762+00:00 xUnit.net INFORMATION   Starting:    Northwind.UnitTests
+2026-12-08T17:54:37.6638832+00:00 xUnit.net INFORMATION   Finished:    Northwind.UnitTests (ID = 'b53e0f253a23509f24eaa183db21ea51023a4fa33ec82bba871a9128e03d4cff')
+2026-12-08T17:54:37.6690386+00:00 xUnit.net INFORMATION === TEST EXECUTION SUMMARY ===
+2026-12-08T17:54:37.6735515+00:00 xUnit.net INFORMATION    Northwind.UnitTests  Total: 3, Errors: 0, Failed: 0, Skipped: 0, Not Run: 0, Time: 1.494s

@@ -22,14 +22,23 @@ public partial class Order
     [Column(TypeName = "nchar (5)")]
     [StringLength(5)]
     [RegularExpression("[A-Z]{5}")]
+
     public string? CustomerId { get; set; }
 
     [Column(TypeName = "INT")]
     public int? EmployeeId { get; set; }
 
     [Column(TypeName = "datetime")]
-    [DataType(DataType.Date)]
     public DateTime? OrderDate { get; set; }
+
+    [Column(TypeName = "datetime")]
+    public DateTime? RequiredDate { get; set; }
+
+    [Column(TypeName = "datetime")]
+    public DateTime? ShippedDate { get; set; }
+
+    [Column(TypeName = "INT")]
+    public int? ShipVia { get; set; }
 
     [Column(TypeName = "money")]
     public decimal? Freight { get; set; }
