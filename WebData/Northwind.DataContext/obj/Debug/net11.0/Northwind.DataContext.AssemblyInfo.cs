@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Northwind.DataContext")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+47d9b6c2bdd25cdc809030c094ba9985576f150d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b57bbd926b7e8fa079c4eede8ff61f76ee56556")]
 [assembly: System.Reflection.AssemblyProductAttribute("Northwind.DataContext")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Northwind.DataContext")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

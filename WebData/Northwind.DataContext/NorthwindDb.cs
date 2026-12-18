@@ -36,22 +36,16 @@ public partial class NorthwindDb : DbContext
         if (!optionsBuilder.IsConfigured)
         {
             string database = "Northwind.db";
-            string dir = Environment.CurrentDirectory;
-            string path = string.Empty;
+            DirectoryInfo? dir = new(AppContext.BaseDirectory);
 
-            if (dir.EndsWith("net11.0"))
+            while (dir is not null && !File.Exists(Path.Combine(dir.FullName, database)))
             {
-                // We are in the <project>\bin\<Debug|Release>\net11.0 
-                // directory so move up four levels.
-                path = Path.Combine("..", "..", "..", "..", database);
-            }
-            else
-            {
-                // We are in the <project> directory so move up one level.
-                path = Path.Combine("..", database);
+                dir = dir.Parent;
             }
 
-            path = Path.GetFullPath(path); // Convert to absolute path.
+            string path = dir is not null
+                ? Path.Combine(dir.FullName, database)
+                : Path.GetFullPath(Path.Combine("..", database));
 
             try
             {
@@ -71,14 +65,11 @@ public partial class NorthwindDb : DbContext
             optionsBuilder.UseSqlite($"Data Source={path}");
 
             optionsBuilder.LogTo(NorthwindDbLogger.WriteLine,
-              [ Microsoft.EntityFrameworkCore.Diagnostics.RelationalEventId.CommandExecuting ])
+              [Microsoft.EntityFrameworkCore.Diagnostics.RelationalEventId.CommandExecuting])
             #if DEBUG
                 .EnableSensitiveDataLogging() // Include SQL parameters.
                 .EnableDetailedErrors();
             #endif
-                 // This is the end of the method call.
-
-            
         }
     }
 
