@@ -114,10 +114,13 @@ public partial class NorthwindDb : DbContext
             entity.Property(e => e.ShipperId);
         });
 
-        modelBuilder.Entity<Supplier>(entity =>
+        modelBuilder.Entity<Supplier>(static entity =>
         {
             entity.Property(e => e.SupplierId);
         });
+
+        // A global filter to remove discontinued products.
+        modelBuilder.Entity<Product>().HasQueryFilter(static p => !p.Discontinued); // static lambda expression to avoid capturing 'this' and prevent memory leaks.
 
         OnModelCreatingPartial(modelBuilder);
     }

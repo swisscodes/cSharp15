@@ -1,5 +1,10 @@
 <Solution>
+  <Folder Name="/Northwind.Blazor/">
+    <Project Path="Northwind.Blazor/Northwind.Blazor.Client/Northwind.Blazor.Client.csproj" />
+    <Project Path="Northwind.Blazor/Northwind.Blazor/Northwind.Blazor.csproj" />
+  </Folder>
   <Project Path="EFCore/EFCore.csproj" />
+  <Project Path="Northwind.Blazor.Services/Northwind.Blazor.Services.csproj" />
   <Project Path="Northwind.DataContext/Northwind.DataContext.csproj" />
   <Project Path="Northwind.EntityModels/Northwind.EntityModels.csproj" />
   <Project Path="Northwind.UnitTests/Northwind.UnitTests.csproj" />
