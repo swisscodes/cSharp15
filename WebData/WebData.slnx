@@ -8,4 +8,6 @@
   <Project Path="Northwind.DataContext/Northwind.DataContext.csproj" />
   <Project Path="Northwind.EntityModels/Northwind.EntityModels.csproj" />
   <Project Path="Northwind.UnitTests/Northwind.UnitTests.csproj" />
+  <Project Path="Northwind.WebApi.IntegrationTests/Northwind.WebApi.IntegrationTests.csproj" />
+  <Project Path="Northwind.WebApi/Northwind.WebApi.csproj" />
 </Solution>

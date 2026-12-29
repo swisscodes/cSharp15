@@ -2,7 +2,7 @@
   "version": 4,
   "targets": {
     "net11.0": {
-      "Microsoft.AspNetCore.App.Internal.Assets/11.0.0": {
+      "Microsoft.AspNetCore.App.Internal.Assets/11.0.1": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.AspNetCore.App.Internal.Assets.targets": {}
@@ -390,13 +390,13 @@
           }
         }
       },
-      "Microsoft.NET.ILLink.Tasks/11.0.0": {
+      "Microsoft.NET.ILLink.Tasks/11.0.1": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/11.0.0": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/11.0.1": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
@@ -405,7 +405,7 @@
       }
     },
     "net11.0/browser-wasm": {
-      "Microsoft.AspNetCore.App.Internal.Assets/11.0.0": {
+      "Microsoft.AspNetCore.App.Internal.Assets/11.0.1": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.AspNetCore.App.Internal.Assets.targets": {}
@@ -793,13 +793,13 @@
           }
         }
       },
-      "Microsoft.NET.ILLink.Tasks/11.0.0": {
+      "Microsoft.NET.ILLink.Tasks/11.0.1": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.ILLink.Tasks.props": {}
         }
       },
-      "Microsoft.NET.Sdk.WebAssembly.Pack/11.0.0": {
+      "Microsoft.NET.Sdk.WebAssembly.Pack/11.0.1": {
         "type": "package",
         "build": {
           "build/Microsoft.NET.Sdk.WebAssembly.Pack.props": {},
@@ -809,10 +809,10 @@
     }
   },
   "libraries": {
-    "Microsoft.AspNetCore.App.Internal.Assets/11.0.0": {
-      "sha512": "Mc4ywjacnewbl9TPTfRaBxGpBJudLEHCpJrG4digzG5v32aJkC1PwCDHwSq0nPiuMftMVAqnlhl6nKZpW60Gwg==",
+    "Microsoft.AspNetCore.App.Internal.Assets/11.0.1": {
+      "sha512": "zg+7eHdQl5MJqpSFvLN/SyfuxiMo7nM3QZY9KnOU8J1uZQ6aPToYYr58Qrmhp4pVHfxvpms5dP4dkSwsIZvO9g==",
       "type": "package",
-      "path": "microsoft.aspnetcore.app.internal.assets/11.0.0",
+      "path": "microsoft.aspnetcore.app.internal.assets/11.0.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -824,7 +824,7 @@
         "build/StaticWebAssets.Groups.targets",
         "buildMultiTargeting/Microsoft.AspNetCore.App.Internal.Assets.targets",
         "buildTransitive/Microsoft.AspNetCore.App.Internal.Assets.targets",
-        "microsoft.aspnetcore.app.internal.assets.11.0.0.nupkg.sha512",
+        "microsoft.aspnetcore.app.internal.assets.11.0.1.nupkg.sha512",
         "microsoft.aspnetcore.app.internal.assets.nuspec",
         "staticwebassets/_framework/blazor.server.js",
         "staticwebassets/_framework/blazor.server.js.map",
@@ -1334,10 +1334,10 @@
         "microsoft.jsinterop.webassembly.nuspec"
       ]
     },
-    "Microsoft.NET.ILLink.Tasks/11.0.0": {
-      "sha512": "gK2aq4XvChj5kvozpPHrkfKkr7zc5Z4xoTrJb4GPZzDEPMlCk0TX632bwY3LsWcX2UVcVRQBBGzsBGC2lq6YhA==",
+    "Microsoft.NET.ILLink.Tasks/11.0.1": {
+      "sha512": "ip8/LkbVXCEuHXMQnySmDfEk0ggxwmpE91sv5gyiDr0V9YHocO2Sy0GqrT6RYunyuIMpIjse5To5t3mom8NtSg==",
       "type": "package",
-      "path": "microsoft.net.illink.tasks/11.0.0",
+      "path": "microsoft.net.illink.tasks/11.0.1",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -1351,7 +1351,7 @@
         "build/Microsoft.NET.ILLink.Analyzers.props",
         "build/Microsoft.NET.ILLink.Tasks.props",
         "build/Microsoft.NET.ILLink.targets",
-        "microsoft.net.illink.tasks.11.0.0.nupkg.sha512",
+        "microsoft.net.illink.tasks.11.0.1.nupkg.sha512",
         "microsoft.net.illink.tasks.nuspec",
         "tools/net/ILLink.Tasks.deps.json",
         "tools/net/ILLink.Tasks.dll",
@@ -1385,10 +1385,10 @@
         "useSharedDesignerContext.txt"
       ]
     },
-    "Microsoft.NET.Sdk.WebAssembly.Pack/11.0.0": {
-      "sha512": "fvNAQsY36JwF/UNNkcPw+jEbcfHCNVkqKlgL7PBlolyXa+rSODtI5bQ4QLl3jr3QyRIAC6bIXGpXghH35+jI0w==",
+    "Microsoft.NET.Sdk.WebAssembly.Pack/11.0.1": {
+      "sha512": "MJlSAho/2ERB0QmNTs/7qhZ/y9z14M7v56UAi2H4Q4ARqGWHSaXa0ROI4HRUXzzsX2o2Vl3S+BFe+1r7ieHadA==",
       "type": "package",
-      "path": "microsoft.net.sdk.webassembly.pack/11.0.0",
+      "path": "microsoft.net.sdk.webassembly.pack/11.0.1",
       "hasTools": true,
       "files": [
         ".nupkg.metadata",
@@ -1418,7 +1418,7 @@
         "build/Microsoft.NET.Sdk.WebAssembly.Pack.targets",
         "build/Wasm.web.config",
         "build/browser.runtimeconfig.template.json",
-        "microsoft.net.sdk.webassembly.pack.11.0.0.nupkg.sha512",
+        "microsoft.net.sdk.webassembly.pack.11.0.1.nupkg.sha512",
         "microsoft.net.sdk.webassembly.pack.nuspec",
         "tools/net/Microsoft.NET.Sdk.WebAssembly.Pack.Tasks.dll",
         "tools/net/Microsoft.NET.WebAssembly.Webcil.dll",
@@ -1429,10 +1429,10 @@
   },
   "projectFileDependencyGroups": {
     "net11.0": [
-      "Microsoft.AspNetCore.App.Internal.Assets >= 11.0.0",
+      "Microsoft.AspNetCore.App.Internal.Assets >= 11.0.1",
       "Microsoft.AspNetCore.Components.WebAssembly >= 11.0.0",
-      "Microsoft.NET.ILLink.Tasks >= 11.0.0",
-      "Microsoft.NET.Sdk.WebAssembly.Pack >= 11.0.0"
+      "Microsoft.NET.ILLink.Tasks >= 11.0.1",
+      "Microsoft.NET.Sdk.WebAssembly.Pack >= 11.0.1"
     ]
   },
   "packageFolders": {
@@ -1485,7 +1485,7 @@
           "Microsoft.AspNetCore.App.Internal.Assets": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[11.0.0, )",
+            "version": "[11.0.1, )",
             "autoReferenced": true
           },
           "Microsoft.AspNetCore.Components.WebAssembly": {
@@ -1496,13 +1496,13 @@
           "Microsoft.NET.ILLink.Tasks": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[11.0.0, )",
+            "version": "[11.0.1, )",
             "autoReferenced": true
           },
           "Microsoft.NET.Sdk.WebAssembly.Pack": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[11.0.0, )",
+            "version": "[11.0.1, )",
             "autoReferenced": true
           }
         },
@@ -1541,7 +1541,7 @@
         "downloadDependencies": [
           {
             "name": "Microsoft.NETCore.App.Runtime.Mono.browser-wasm",
-            "version": "[11.0.0, 11.0.0]"
+            "version": "[11.0.1, 11.0.1]"
           }
         ],
         "frameworkReferences": {
@@ -1549,7 +1549,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/home/swissbobo/.local/share/dotnetup/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/home/swissbobo/.local/share/dotnetup/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.Extensions.Caching.Abstractions": "(,11.0.32767]",

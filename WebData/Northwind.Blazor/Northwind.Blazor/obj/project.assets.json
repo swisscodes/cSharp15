@@ -2,7 +2,7 @@
   "version": 4,
   "targets": {
     "net11.0": {
-      "Microsoft.AspNetCore.App.Internal.Assets/11.0.0": {
+      "Microsoft.AspNetCore.App.Internal.Assets/11.0.1": {
         "type": "package",
         "build": {
           "buildTransitive/Microsoft.AspNetCore.App.Internal.Assets.targets": {}
@@ -417,10 +417,10 @@
     }
   },
   "libraries": {
-    "Microsoft.AspNetCore.App.Internal.Assets/11.0.0": {
-      "sha512": "Mc4ywjacnewbl9TPTfRaBxGpBJudLEHCpJrG4digzG5v32aJkC1PwCDHwSq0nPiuMftMVAqnlhl6nKZpW60Gwg==",
+    "Microsoft.AspNetCore.App.Internal.Assets/11.0.1": {
+      "sha512": "zg+7eHdQl5MJqpSFvLN/SyfuxiMo7nM3QZY9KnOU8J1uZQ6aPToYYr58Qrmhp4pVHfxvpms5dP4dkSwsIZvO9g==",
       "type": "package",
-      "path": "microsoft.aspnetcore.app.internal.assets/11.0.0",
+      "path": "microsoft.aspnetcore.app.internal.assets/11.0.1",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -432,7 +432,7 @@
         "build/StaticWebAssets.Groups.targets",
         "buildMultiTargeting/Microsoft.AspNetCore.App.Internal.Assets.targets",
         "buildTransitive/Microsoft.AspNetCore.App.Internal.Assets.targets",
-        "microsoft.aspnetcore.app.internal.assets.11.0.0.nupkg.sha512",
+        "microsoft.aspnetcore.app.internal.assets.11.0.1.nupkg.sha512",
         "microsoft.aspnetcore.app.internal.assets.nuspec",
         "staticwebassets/_framework/blazor.server.js",
         "staticwebassets/_framework/blazor.server.js.map",
@@ -773,7 +773,7 @@
   },
   "projectFileDependencyGroups": {
     "net11.0": [
-      "Microsoft.AspNetCore.App.Internal.Assets >= 11.0.0",
+      "Microsoft.AspNetCore.App.Internal.Assets >= 11.0.1",
       "Microsoft.AspNetCore.Components.WebAssembly.Server >= 11.0.0",
       "Microsoft.EntityFrameworkCore.Sqlite >= 11.0.0",
       "Northwind.Blazor.Client >= 1.0.0",
@@ -841,7 +841,7 @@
           "Microsoft.AspNetCore.App.Internal.Assets": {
             "suppressParent": "All",
             "target": "Package",
-            "version": "[11.0.0, )",
+            "version": "[11.0.1, )",
             "autoReferenced": true
           },
           "Microsoft.AspNetCore.Components.WebAssembly.Server": {
@@ -895,7 +895,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "/home/swissbobo/.local/share/dotnetup/dotnet/sdk/11.0.100/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "/home/swissbobo/.local/share/dotnetup/dotnet/sdk/11.0.101/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,11.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,11.0.32767]",

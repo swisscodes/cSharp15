@@ -1,10 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "mzZfv65zzkc=",
+  "dgSpecHash": "tSVmVr19gZM=",
   "success": true,
   "projectFilePath": "/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor.Client/Northwind.Blazor.Client.csproj",
   "expectedPackageFiles": [
-    "/home/swissbobo/.nuget/packages/microsoft.aspnetcore.app.internal.assets/11.0.0/microsoft.aspnetcore.app.internal.assets.11.0.0.nupkg.sha512",
+    "/home/swissbobo/.nuget/packages/microsoft.aspnetcore.app.internal.assets/11.0.1/microsoft.aspnetcore.app.internal.assets.11.0.1.nupkg.sha512",
     "/home/swissbobo/.nuget/packages/microsoft.aspnetcore.authorization/11.0.0/microsoft.aspnetcore.authorization.11.0.0.nupkg.sha512",
     "/home/swissbobo/.nuget/packages/microsoft.aspnetcore.components/11.0.0/microsoft.aspnetcore.components.11.0.0.nupkg.sha512",
     "/home/swissbobo/.nuget/packages/microsoft.aspnetcore.components.analyzers/11.0.0/microsoft.aspnetcore.components.analyzers.11.0.0.nupkg.sha512",
@@ -27,9 +27,9 @@
     "/home/swissbobo/.nuget/packages/microsoft.extensions.validation/11.0.0/microsoft.extensions.validation.11.0.0.nupkg.sha512",
     "/home/swissbobo/.nuget/packages/microsoft.jsinterop/11.0.0/microsoft.jsinterop.11.0.0.nupkg.sha512",
     "/home/swissbobo/.nuget/packages/microsoft.jsinterop.webassembly/11.0.0/microsoft.jsinterop.webassembly.11.0.0.nupkg.sha512",
-    "/home/swissbobo/.nuget/packages/microsoft.net.illink.tasks/11.0.0/microsoft.net.illink.tasks.11.0.0.nupkg.sha512",
-    "/home/swissbobo/.nuget/packages/microsoft.net.sdk.webassembly.pack/11.0.0/microsoft.net.sdk.webassembly.pack.11.0.0.nupkg.sha512",
-    "/home/swissbobo/.nuget/packages/microsoft.netcore.app.runtime.mono.browser-wasm/11.0.0/microsoft.netcore.app.runtime.mono.browser-wasm.11.0.0.nupkg.sha512"
+    "/home/swissbobo/.nuget/packages/microsoft.net.illink.tasks/11.0.1/microsoft.net.illink.tasks.11.0.1.nupkg.sha512",
+    "/home/swissbobo/.nuget/packages/microsoft.net.sdk.webassembly.pack/11.0.1/microsoft.net.sdk.webassembly.pack.11.0.1.nupkg.sha512",
+    "/home/swissbobo/.nuget/packages/microsoft.netcore.app.runtime.mono.browser-wasm/11.0.1/microsoft.netcore.app.runtime.mono.browser-wasm.11.0.1.nupkg.sha512"
   ],
   "logs": []
 }

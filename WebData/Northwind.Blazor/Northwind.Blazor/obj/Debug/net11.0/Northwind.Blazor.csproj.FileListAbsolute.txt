@@ -90,10 +90,6 @@
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/09nromaeli-{0}-ir474ug6zy-ir474ug6zy.gz
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/i4rd2eosrz-{0}-5cl6jzyzps-5cl6jzyzps.gz
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/wkpdfmft5b-{0}-a2c1phmbzv-a2c1phmbzv.gz
-/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/ccwk9o11pu-{0}-sxklonbzux-sxklonbzux.gz
-/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/o4b6igg9d4-{0}-uqbar8ymh8-uqbar8ymh8.gz
-/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/fr1qennq68-{0}-yrew3uaoal-yrew3uaoal.gz
-/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/pn88bwy0ib-{0}-fdjpqyrvfx-fdjpqyrvfx.gz
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/7c926lw7wm-{0}-k9qpjiuvm2-k9qpjiuvm2.gz
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/5fm40lwup3-{0}-cyz5k529gx-cyz5k529gx.gz
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/txx79q591b-{0}-k0fm3909y2-k0fm3909y2.gz
@@ -157,3 +153,7 @@
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/bin/Debug/net11.0/runtimes/win-arm64/native/e_sqlite3.dll
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/bin/Debug/net11.0/runtimes/win-x64/native/e_sqlite3.dll
 /home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/bin/Debug/net11.0/runtimes/win-x86/native/e_sqlite3.dll
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/ccwk9o11pu-{0}-ejc9ch39g8-ejc9ch39g8.gz
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/o4b6igg9d4-{0}-uwqjbfs957-uwqjbfs957.gz
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/fr1qennq68-{0}-w10ixll49v-w10ixll49v.gz
+/home/swissbobo/Noroff/CODES/cSharp/WebData/Northwind.Blazor/Northwind.Blazor/obj/Debug/net11.0/compressed/pn88bwy0ib-{0}-c6gkm4tjcq-c6gkm4tjcq.gz
